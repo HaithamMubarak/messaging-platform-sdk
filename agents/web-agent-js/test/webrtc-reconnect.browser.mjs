@@ -18,7 +18,7 @@ const here = path.dirname(fileURLToPath(import.meta.url));
 const helperFile = path.join(here, '..', 'js', 'web-agent.webrtc.js');
 const require = createRequire(import.meta.url);
 const pwDir = process.env.PLAYWRIGHT_DIR
-    || path.resolve(here, '..', '..', '..', '..', 'messaging-platform-apps', 'node_modules', 'playwright');
+    || path.resolve(here, '..', '..', '..', '..', 'hmdev-apps', 'node_modules', 'playwright');
 const { chromium } = require(fs.existsSync(pwDir) ? pwDir : 'playwright');
 
 const channel = process.env.PW_CHANNEL || (process.platform === 'win32' ? 'msedge' : undefined);

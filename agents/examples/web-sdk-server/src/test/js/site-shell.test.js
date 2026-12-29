@@ -124,7 +124,7 @@ function publicPages() {
     const pages = Object.keys(shell.PAGES || {}).map((p) => path.join(shell.STATIC, p));
     const catalogue = path.join(DEV, 'messaging-platform-services', 'docker', 'apps-service', 'index.html');
     if (fs.existsSync(catalogue)) pages.push(catalogue);
-    const apps = path.join(DEV, 'messaging-platform-apps', 'apps');
+    const apps = path.join(DEV, 'hmdev-apps', 'apps');
     if (fs.existsSync(apps)) {
         for (const a of fs.readdirSync(apps)) {
             const f = path.join(apps, a, 'index.html');

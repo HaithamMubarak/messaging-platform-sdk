@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * The one site shell (hub consolidation phase 2, 2026-10-03; plan in messaging-platform-ops
+ * The one site shell (hub consolidation phase 2, 2026-10-03; plan in hmdev-ops
  * AI/product/HUB-SITE-CONSOLIDATION-PLAN-OCT03-2026.md section 7).
  *
  * Five page shells had grown, each with its own header, footer, logo and nav. This writes ONE

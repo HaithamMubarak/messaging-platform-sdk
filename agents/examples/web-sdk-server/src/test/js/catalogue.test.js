@@ -25,7 +25,7 @@ const cat = JSON.parse(read('data/catalogue.json'));
 const SDK = '/messaging-platform/sdk/';
 // The private apps repo, when a checkout sits beside this one (the public build has none).
 const APPS_DIR = process.env.SIBLING_APPS_DIR
-    || path.join(__dirname, '..', '..', '..', '..', '..', '..', '..', 'messaging-platform-apps');
+    || path.join(__dirname, '..', '..', '..', '..', '..', '..', '..', 'hmdev-apps');
 
 let failed = 0;
 function check(name, fn) {

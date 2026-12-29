@@ -1,4 +1,4 @@
 /* Canonical Hub navigation: since hub consolidation phase 2 (2026-10-03) this is site-shell.css.
-   Kept as a name because the app landings in messaging-platform-apps load it live from the hub. */
+   Kept as a name because the app landings in hmdev-apps load it live from the hub. */
 @import url('site-shell.css');
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}}

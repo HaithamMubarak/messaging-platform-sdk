@@ -17,7 +17,7 @@ const STATIC = path.join(__dirname, '..', '..', 'main', 'resources', 'static');
 
 /**
  * The apps repo beside this one: SIBLING_APPS_DIR, else the first ancestor that has a
- * messaging-platform-apps folder. A fixed "seven levels up" found it from the main
+ * hmdev-apps folder. A fixed "seven levels up" found it from the main
  * checkout only; from a worktree (dev/worktrees/<repo>/<branch>/...) it looked in the
  * wrong folder and this test went red on scripts that only the apps load (2026-10-26).
  */
@@ -25,7 +25,7 @@ function findApps() {
     const given = process.env.SIBLING_APPS_DIR;
     if (given) return fs.existsSync(path.join(given, 'apps')) ? given : null;
     for (let dir = __dirname; path.dirname(dir) !== dir; dir = path.dirname(dir)) {
-        const candidate = path.join(path.dirname(dir), 'messaging-platform-apps');
+        const candidate = path.join(path.dirname(dir), 'hmdev-apps');
         if (fs.existsSync(path.join(candidate, 'apps'))) return candidate;
     }
     return null;
